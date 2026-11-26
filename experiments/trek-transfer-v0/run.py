@@ -11,6 +11,8 @@ from fixtures import SYNTHETIC_FACTS, TREK_FACTS
 from learner import TinyLearner, delta_into_exact_base, sha256, train
 
 
+import utils.transport
+import utils.session
 def one_hot(index, size):
     return [1.0 if k == index else 0.0 for k in range(size)]
 
